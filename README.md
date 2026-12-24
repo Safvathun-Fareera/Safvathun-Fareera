@@ -1,16 +1,15 @@
-## Hi there 👋
+# Safvathun Fareera
+Computer science graduate from Tirunelveli, looking for a fresher MIS executive or data entry role.
 
-<!--
-**Safvathun-Fareera/Safvathun-Fareera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+Excel (SUMIF, COUNTIF, IF, VLOOKUP), sorting, filters, pivot tables, charts, data cleaning, Google Sheets
 
-Here are some ideas to get you started:
+## Project: Sales Report and Dashboard
+Practice data with 30 sales records.
+- Total sales: 161,200
+- Top city: Mumbai
+- Top product: Monitor
+- Top salesperson: Pooja
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+safva05@gmail.com
